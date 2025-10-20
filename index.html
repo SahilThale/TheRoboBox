@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The ROBO Box — STEM Learning Solutions</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Kalam:wght@400;700&family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity=""
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <meta
+      name="description"
+      content="The ROBO Box — Hands-on robotics kits, curriculum and teacher resources to bring STEM to schools and students."
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-container">
+        <div class="brand">
+          <a href="#home" class="logo" aria-label="The ROBO Box homepage">
+            <img
+              src="images/logo.png"
+              alt="The ROBO Box Logo"
+              class="logo-image"
+            />
+          </a>
+          TheRoboBox 
+        </div>
+
+        <button
+          id="navToggle"
+          class="mobile-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Toggle menu"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <nav
+          id="primary-nav"
+          class="primary-nav"
+          role="navigation"
+          aria-label="Primary"
+        >
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li>
+              <a href="#"
+                >Schools
+                <span class="dropdown-indicator"
+                  ><i class="fas fa-chevron-down"></i></span
+              ></a>
+            </li>
+            <li>
+              <a href="#"
+                >Kids
+                <span class="dropdown-indicator"
+                  ><i class="fas fa-chevron-down"></i></span
+              ></a>
+            </li>
+            <li><a href="#workshop">Workshop</a></li>
+            <li><a href="#books">Books</a></li>
+            <li>
+              <a href="#"
+                >Resources
+                <span class="dropdown-indicator"
+                  ><i class="fas fa-chevron-down"></i></span
+              ></a>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+   
+        <div class="blob blob--green" aria-hidden="true"></div>
+        <div class="blob blob--pink" aria-hidden="true"></div>
+        <div class="blob blob--yellow" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1 class="reveal">
+              Build. Code. Create.<br />Unbox Your Potential.
+            </h1>
+            <p class="lead reveal">
+              The ROBO Box delivers exciting, hands-on robotics kits and
+              workshops designed to make learning STEM, coding, and engineering
+              fun and accessible for every student.
+            </p>
+            <div class="hero-cta reveal" data-delay="100">
+              <a class="btn primary" href="#solutions">Explore Solutions</a>
+              <a class="btn outline" href="#about">Our Mission</a>
+            </div>
+          </div>
+
+          <aside class="hero-visual reveal" data-delay="160" aria-hidden="true">
+            <div class="visual-card">
+              <img src="images/heroimg.png" alt="Students learning robotics" />
+              <div class="visual-caption">
+                Hands-on workshops in remote & urban schools
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <i class="fas fa-robot doodle doodle--1" aria-hidden="true"></i>
+        <i class="fas fa-pencil-alt doodle doodle--2" aria-hidden="true"></i>
+        <i class="fas fa-cogs doodle doodle--4" aria-hidden="true"></i>
+      </section>
+
+      <section id="about" class="about">
+      <div class="container">
+        <div class="section-title">
+          <h2 class="reveal">About The ROBO Box</h2>
+          <p class="reveal">
+            Bridging the tech gap with engaging robotics programs & resources for schools.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media reveal parallax-container">
+            <img
+              loading="lazy"
+              src="images/aboutus.png"
+              alt="Students collaborating on robotics project"
+              class="parallax-image"
+            />
+          </div>
+
+          <div class="about-body reveal" data-delay="80">
+            <h3 class="about-heading">Our Vision: STEM for Every Student</h3>
+            <p class="about-text">
+              We turn curiosity into capability. Our programs blend builds, sensors, coding & real-world projects, empowering learners with confidence and skill.
+            </p>
+
+            <div class="about-stats reveal" data-delay="150">
+              <div class="stat-item">
+                <span class="stat-number" data-target="5000">0</span>+
+                <span class="stat-label">Students Inspired</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="150">0</span>+
+                <span class="stat-label">Schools Partnered</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-target="3">0</span>+
+                <span class="stat-label">Core Programs</span>
+              </div>
+            </div>
+
+            <div class="accordion reveal" data-delay="200">
+              <div class="accordion-item">
+                <button class="accordion-header" aria-expanded="false">
+                  <span class="accordion-icon icon-green"><i class="fas fa-layer-group"></i></span>
+                  <span class="accordion-title">Tiered Robotics Kits</span>
+                  <span class="accordion-indicator"><i class="fas fa-chevron-down"></i></span>
+                </button>
+                <div class="accordion-content">
+                  <p>Progressive kits designed for different age groups: Starter (Ages 8+) → Explorer (Ages 11+) → Inventor Pro (Ages 15+).</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" aria-expanded="false">
+                   <span class="accordion-icon icon-yellow"><i class="fas fa-clipboard-list"></i></span>
+                   <span class="accordion-title">Curriculum & Lessons</span>
+                   <span class="accordion-indicator"><i class="fas fa-chevron-down"></i></span>
+                </button>
+                <div class="accordion-content">
+                  <p>Standards-aligned lesson plans, project guides, assessments, and activities ready for classroom integration.</p>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-header" aria-expanded="false">
+                   <span class="accordion-icon icon-pink"><i class="fas fa-chalkboard-teacher"></i></span>
+                   <span class="accordion-title">Teacher Support</span>
+                  <span class="accordion-indicator"><i class="fas fa-chevron-down"></i></span>
+                </button>
+                <div class="accordion-content">
+                  <p>Comprehensive training resources, setup guides, troubleshooting tips, and ongoing support for educators.</p>
+                </div>
+              </div>
+            </div>
+
+            <a class="btn primary btn-about reveal" data-delay="300" href="#contact">Partner With Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+      <section id="features" class="features">
+        <div class="container">
+          <div class="section-title">
+            <h2 class="reveal">What We Offer Schools</h2>
+            <p class="reveal">
+              Engaging workshops and modular solutions designed to foster
+              problem solving, collaboration, and a love for STEM.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon"><i class="fas fa-microchip"></i></div>
+              <h3>IoT & Robotics Workshops</h3>
+              <p>
+                Hands-on sessions where students build, program and test
+                functional devices and robots.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" data-delay="80">
+              <div class="feature-icon"><i class="fas fa-flask"></i></div>
+              <h3>Science Demos</h3>
+              <p>
+                Live demonstrations that make principles tangible and spark
+                curiosity across grades.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" data-delay="140">
+              <div class="feature-icon"><i class="fas fa-users-cog"></i></div>
+              <h3>Team Challenges</h3>
+              <p>
+                Project-based competitions that build collaboration, systems
+                thinking and creativity.
+              </p>
+            </article>
+
+            <article class="feature-card reveal" data-delay="200">
+              <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+              <h3>Career Awareness</h3>
+              <p>
+                Introduce students to STEM career pathways and real-world
+                applications of technology.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- <section id="solutions" class="solutions">
+        <div class="container">
+          <div class="section-title">
+            <h2 class="reveal">Our Experiential Learning Solutions</h2>
+            <p class="reveal">
+              Comprehensive packages tailored for classroom adoption and
+              extracurricular clubs.
+            </p>
+          </div>
+
+          <div class="solutions-grid">
+            <article class="solution-card reveal">
+              <div class="solution-top solution-top--teal">
+                <i class="fas fa-robot"></i>
+              </div>
+              <div class="solution-body">
+                <h3>Starter Bot Kit</h3>
+                <p>
+                  Ages 8–12 — Blocks & sensors for first builds and coding
+                  confidence.
+                </p>
+                <div class="solution-actions">
+                  <span class="price">₹3,999</span>
+                  <a class="btn outline small" href="#contact">Inquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="solution-card reveal" data-delay="80">
+              <div class="solution-top solution-top--yellow">
+                <i class="fas fa-cogs"></i>
+              </div>
+              <div class="solution-body">
+                <h3>Explorer Kit</h3>
+                <p>
+                  Ages 11–15 — Expandable sensors and guided projects for deeper
+                  learning.
+                </p>
+                <div class="solution-actions">
+                  <span class="price">₹6,499</span>
+                  <a class="btn outline small" href="#contact">Inquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="solution-card reveal" data-delay="140">
+              <div class="solution-top solution-top--pink">
+                <i class="fas fa-brain"></i>
+              </div>
+              <div class="solution-body">
+                <h3>Inventor Pro</h3>
+                <p>
+                  Ages 15+ — Advanced controllers, AI modules and IoT
+                  integrations.
+                </p>
+                <div class="solution-actions">
+                  <span class="price">₹10,999</span>
+                  <a class="btn outline small" href="#contact">Inquire</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section> -->
+
+      <section id="testimonials" class="testimonials">
+        <div class="container">
+          <div class="section-title">
+            <h2 class="reveal">Impact Stories</h2>
+            <p class="reveal">
+              Voices from schools, teachers and students who experienced the
+              ROBO Box.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <blockquote class="testimonial-card reveal">
+              <p class="testimonial-text">
+                "The ROBO Box transformed our classroom. Students were building,
+                coding and collaborating — it changed how they approach
+                problems."
+              </p>
+              <div class="testimonial-meta">
+                <div class="avatar">MS</div>
+                <div>
+                  <strong>S. Maria</strong><br /><small>STEM Teacher</small>
+                </div>
+              </div>
+            </blockquote>
+
+            <blockquote class="testimonial-card reveal" data-delay="80">
+              <p class="testimonial-text">
+                "My son built a soil-sensor for our terrace garden — he is now
+                fascinated by electronics and data."
+              </p>
+              <div class="testimonial-meta">
+                <div class="avatar">DJ</div>
+                <div>
+                  <strong>D. Johnson</strong><br /><small>Parent</small>
+                </div>
+              </div>
+            </blockquote>
+
+            <blockquote class="testimonial-card reveal" data-delay="140">
+              <p class="testimonial-text">
+                "We saw increased engagement, critical thinking and teamwork
+                across students after the workshops."
+              </p>
+              <div class="testimonial-meta">
+                <div class="avatar">SR</div>
+                <div>
+                  <strong>S. Rodriguez</strong><br /><small>Student</small>
+                </div>
+              </div>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="cta">
+        <div class="container cta-inner">
+          <div class="cta-body reveal">
+            <h2>Join Our Mission to Empower Future Innovators</h2>
+            <p>
+              Are you a school, educator, or partner? Get in touch to bring
+              hands-on STEM programs to your students.
+            </p>
+            <div class="cta-actions">
+              <a class="btn primary" href="mailto:info@therobobox.com"
+                >Contact Us</a
+              >
+              <a class="btn outline" href="#solutions">Request Program Info</a>
+            </div>
+          </div>
+
+          <div class="cta-image reveal" data-delay="100" aria-hidden="true">
+            <img
+              loading="lazy"
+              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70"
+              alt="Teacher leading workshop"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h4>The <span>ROBO</span> Box</h4>
+          <p>
+            Accessible, hands-on STEM education for classrooms and communities.
+          </p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h5>Quick links</h5>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Offerings</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="#">Lesson plans</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">Teacher portal</a></li>
+            <li><a href="#">Volunteer</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Contact</h5>
+          <ul class="contact-list">
+            <li><i class="fas fa-envelope"></i> info@therobobox.com</li>
+            <li><i class="fas fa-phone"></i> +91-XXXXXXXXXX</li>
+            <li><i class="fas fa-map-marker-alt"></i> India (Nationwide)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="copyright">
+        &copy; <span id="year"></span> The ROBO Box. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // --- Mobile Nav Toggle ---
+        const navToggle = document.getElementById("navToggle");
+        const primaryNav = document.getElementById("primary-nav");
+
+        if (navToggle && primaryNav) {
+          navToggle.addEventListener("click", () => {
+            const isExpanded =
+              navToggle.getAttribute("aria-expanded") === "true";
+            navToggle.setAttribute("aria-expanded", !isExpanded);
+            primaryNav.classList.toggle("open");
+
+            const icon = navToggle.querySelector("i");
+            if (icon) {
+              icon.classList.toggle("fa-bars", isExpanded);
+              icon.classList.toggle("fa-times", !isExpanded);
+            }
+          });
+        }
+
+        // --- Close Nav on Link Click ---
+        const navLinks = document.querySelectorAll("#primary-nav a");
+        navLinks.forEach((link) => {
+          link.addEventListener("click", () => {
+            if (link.querySelector(".dropdown-indicator")) {
+              return;
+            }
+            if (primaryNav.classList.contains("open")) {
+              navToggle.click();
+            }
+          });
+        });
+
+        // --- Footer Year ---
+        const yearSpan = document.getElementById("year");
+        if (yearSpan) {
+          yearSpan.textContent = new Date().getFullYear();
+        }
+
+        // --- Scroll Reveal Animation ---
+        const revealElements = document.querySelectorAll(".reveal");
+        const revealObserver = new IntersectionObserver(
+          (entries, observer) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const delay = entry.target.dataset.delay || 0;
+                setTimeout(() => {
+                  entry.target.classList.add("visible");
+                }, parseInt(delay));
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        revealElements.forEach((el) => {
+          revealObserver.observe(el);
+        });
+
+        // --- CORRECTED: Hero Blob Mouse Interaction (Listen on Hero Section) ---
+        const heroSection = document.getElementById('home');
+
+        if (heroSection) {
+            heroSection.addEventListener('mousemove', (e) => {
+                // Get mouse position relative to the center of the viewport
+                const mouseX = e.clientX - (window.innerWidth / 2);
+                const mouseY = e.clientY - (window.innerHeight / 2);
+
+                // Update the CSS custom properties on the hero section itself
+                heroSection.style.setProperty('--mouse-x', mouseX);
+                heroSection.style.setProperty('--mouse-y', mouseY);
+            });
+
+             // Optional: Reset position smoothly when mouse leaves hero section
+             heroSection.addEventListener('mouseleave', () => {
+                 heroSection.style.setProperty('--mouse-x', 0);
+                 heroSection.style.setProperty('--mouse-y', 0);
+             });
+        }
+
+      }); // End DOMContentLoaded
+    </script>
+  </body>
+</html>
